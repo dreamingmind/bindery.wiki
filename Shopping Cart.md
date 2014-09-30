@@ -1,3 +1,5 @@
+For the short term I can let an exit from the site with an existing cart, orphan the cart. Ideally I'd save a cookie so the cart could restore later. More work to manage cookies too though, but don't know how much.
+
 ## Controller actions
 **Cart->save(**_Array item_**)**
 * also handles what appear to be **add** requests
