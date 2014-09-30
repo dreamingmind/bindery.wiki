@@ -1,3 +1,3 @@
 Welcome to the bindery wiki!
 
-[Shopping Cart](bindery/wiki/Cart)
+[Shopping Cart](Shopping-Cart)
