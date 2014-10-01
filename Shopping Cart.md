@@ -21,5 +21,15 @@ For the short term I can let an exit from the site with an existing cart, orphan
 
 ## Ajax processes
 ## Session management
+* An guest (non-logged-in user) will be able to shop.
+* Their cart items will be keyed to their session
+* Their session id will be stored as a cookie
+* When a guest logs in 
+    * any cart items on their session will be keyed to their user id and will loose the session key
+    * Additional cart items keyed to their user id will be included in their cart
+* When a guest first arrives on the site,
+    * their browser will be checked for a cookie
+    * any cart items with a session key matching the cookie will be keyed to their new session
+
 ## Helpers
 ## Views
