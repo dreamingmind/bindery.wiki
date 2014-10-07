@@ -1,4 +1,18 @@
-Working making this a plugin. Right now, the controller action logic is being minimized by concentrating it into the model. Actual calls are being moved to the Purchases Component.
+Working on making this a plugin. Right now, the controller action logic is being minimized by concentrating it into the model. Actual calls are being moved to the Purchases Component.
+
+## Purchase Component and the Purchase Factory
+###Cart maintenance###
+The Purchase Component is handling cart maintenance as the User's session and logged in state changes.
+
+###Add to cart and Edit a purchased product###
+When items are added to the cart, the Component passes the current Session and the Posted data from the request to the PurchasedProductFactory. The Factory examines the posted data and instantiates the correct concrete Product Utility for management of the request.
+
+The Product Utility will parse the data into a Cart record and link the source data to that record as a Supplement record.
+
+Planned: Add to cart will be able to detect an edit and re-save a cart record
+
+###Update Quantity###
+Planned: The supplement data will be retrieved, modified and the edited cart record re-saved
 
 ## Controller actions
 **Cart->save(** _Array item_ **)**
@@ -20,6 +34,12 @@ Working making this a plugin. Right now, the controller action logic is being mi
 * Wipe out all the items in the specified cart or the current sessions cart
 
 ## Ajax processes
+* Add to cart
+    * adds an item
+    * returns a rendering of the cart with the new item highlighted
+    * returns a new badge
+* New badge
+
 ## Session management
 * An guest (non-logged-in user) will be able to shop.
 * Their cart items will be keyed to their session
