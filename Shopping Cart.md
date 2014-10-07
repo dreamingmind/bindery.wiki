@@ -1,6 +1,6 @@
 Working on making this a plugin. Right now, the controller action logic is being minimized by concentrating it into the model. Actual calls are being moved to the Purchases Component.
 
-## Purchase Component and the Purchase Factory
+## Purchase Component and the PurchasedProduct Factory
 ###Cart maintenance###
 The Purchase Component is handling cart maintenance as the User's session and logged in state changes.
 
