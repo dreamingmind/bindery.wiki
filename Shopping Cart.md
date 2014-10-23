@@ -11,7 +11,7 @@ When items are added to the cart, the Component passes the current Session and t
 
 The Product Utility will parse the data into a Cart record and link the source data to that record as a Supplement record.
 
-Planned: Add to cart will be able to detect an edit and re-save a cart record
+Planned: Add to cart will be able to detect an edit and re-save a cart record (probably by detection of a cart id in the posted data)
 
 ###Update Quantity###
 Planned: The supplement data will be retrieved, modified and the edited cart record re-saved
