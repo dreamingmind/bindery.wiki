@@ -1,3 +1,5 @@
+[Button Inventory](dreamingmind/bindery/wiki/Shopping-Cart:-Button-Inventory)
+
 Working on making this a plugin. Right now, the controller action logic is being minimized by concentrating it into the model. Actual calls are being moved to the Purchases Component.
 
 ## Purchase Component and the PurchasedProduct Factory
