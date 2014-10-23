@@ -9,6 +9,8 @@ The Purchase Component is handling cart maintenance as the User's session and lo
 ###Add to cart and Edit a purchased product###
 When items are added to the cart, the Component passes the current Session and the Posted data from the request to the PurchasedProductFactory. The Factory examines the posted data and instantiates the correct concrete Product Utility for management of the request.
 
+[Add to cart](Add-to-cart-details)
+
 The Product Utility will parse the data into a Cart record and link the source data to that record as a Supplement record.
 
 Planned: Add to cart will be able to detect an edit and re-save a cart record (probably by detection of a cart id in the posted data)
