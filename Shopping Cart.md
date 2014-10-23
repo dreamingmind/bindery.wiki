@@ -16,21 +16,33 @@ Planned: Add to cart will be able to detect an edit and re-save a cart record (p
 ###Update Quantity###
 Planned: The supplement data will be retrieved, modified and the edited cart record re-saved
 
-## Controller actions
-**Cart->save(** _Array item_ **)**
-* also handles what appear to be **add** requests
-
-**Cart->exists(** _session = NULL_ **)**
+## Component actions
+**Purchases->exists()**
 * if NULL, looks for current session as key
 * returns boolean
 
-**Cart->move(** _oldSession, newSession_ **)**
-* would take care of user logging in after starting a cart or coming back to the site with a cookie
+**Purchases->add()**
+* adds posted data to the current cart
 
-**Cart->retrieve(** _id = 'all'_ **)**
-* get one item or the whole cart
+**Purchases->maintain(** _newSession, oldSession_ **)**
+* Keeps the cart attached to the user as their status changes.
+* They may be returning and have a cookie or changing to logged in status
 
-**Cart->delete(** _id_ **)**
+**Purchases->login()**
+* Called to specifically manage cart attachment when a user logs in
+
+**Purchases->itemCount()**
+* Return the count of items or 0
+
+**Purchases->newBadge()**
+* Ajax call point to get the cart badge for the page
+
+**Purchases->delete(** _id_ **)**
+
+## Cart Model methods
+
+**Cart->fetch(** _session, deep = FALSE_ **)**
+* Get the current cart, possibly with all linked data
 
 **Cart->clear(** _session = NULL_ **)**
 * Wipe out all the items in the specified cart or the current sessions cart
