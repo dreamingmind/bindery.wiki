@@ -25,6 +25,8 @@ Planned: The supplement data will be retrieved, modified and the edited cart rec
 
 **Purchases->add()**
 * adds posted data to the current cart
+* Makes the new Cart record id available at $new
+* Makes the Cart data and linked data available at $cart
 
 **Purchases->maintain(** _newSession, oldSession_ **)**
 * Keeps the cart attached to the user as their status changes.
