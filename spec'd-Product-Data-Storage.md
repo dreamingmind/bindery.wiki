@@ -1,4 +1,3 @@
-![](/Users/dondrake/Pictures/Eye-Fi/10-29-14/DSC04009.JPG )
 Spec'd products may be stored in various tables, depending on the use-context.
 * OrderItem - _items ordered in the past may be edited/Re-ordered_ (**ReO**)
 * Cart - _items in the Cart may be edited_ (**C**)
@@ -53,4 +52,10 @@ Here are the fields and the tables that would use them
 
 </table>
 The plan to link to collection/content/image resolves the long standing problem of how to automate the inclusion of purchase buttons into the site content. Yahoo!!
+
+Any of these can be linked as an orderable or editable item.
+
+Admins should be able to edit in place (to keep content correct)
+
+Others can order, then edit their cart items. Once an item becomes an OrderLine, it can't be edited by the user (but can by the admin)
 
