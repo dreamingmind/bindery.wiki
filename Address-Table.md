@@ -1,4 +1,5 @@
 **Postal recommendations**
+
 Use the following guidelines:
 
 * All capital letters.
