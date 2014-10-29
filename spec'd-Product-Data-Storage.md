@@ -7,34 +7,49 @@ Spec'd products may be stored in various tables, depending on the use-context.
 Here are the fields and the tables that would use them
 <table>
 <tr><td>Field</td>			<td>Cart</td><td>ReOrder</td><td>WishList</td><td>PreSpec'd</td><td>Notes</td></tr>
+
 <tr><td>id</td>				<td>C</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
 <td></td></tr>
+
 <tr><td>product_code</td>	<td>C</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
 <td>Match to the QuickBooks item code</td></tr>
+
 <tr><td>product_name</td>	<td>C</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
 <td>The primary name of the item</td></tr>
-<tr><td>price</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
-<td>cost of a single unit</td></tr>
-<tr><td>quantity</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
-<td>number ordered or on order</td></tr>
-<tr><td>_total_</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
-<td>virtual field = price*quantity</td></tr>
+
 <tr><td>type</td>			<td>C</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
 <td>to identify and make concrete helpers/utitlities</td></tr>
+
 <tr><td>data</td>			<td>*</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
 <td>serialize data for a specification form<br />* Cart stores data in Supplement</td></tr>
+
+<tr><td>price</td>			<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
+<td>cost of a single unit</td></tr>
+
+<tr><td>quantity</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
+<td>number ordered or on order</td></tr>
+
+<tr><td>_total_</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
+<td>virtual field = price*quantity</td></tr>
+
 <tr><td>order_id</td>		<td> </td>	<td>ReO</td>	<td> </td>	<td> </td>
 <td>order is a collection record</td></tr>
+
 <tr><td>user_id</td>		<td>C</td>	<td>ReO</td>	<td>WL</td>	<td> </td>
 <td></td></tr>
+
 <tr><td>session_id</td>		<td>C</td>	<td> </td>		<td> </td>	<td></td>
 <td> if the user is not logged in</td></tr>
+
 <tr><td>collection_id</td>	<td> </td>	<td>ReO</td>	<td> </td>	<td>PS</td>
 <td>link the item to an article</td></tr>
+
 <tr><td>content_id</td>		<td> </td>	<td>ReO</td>	<td> </td>	<td>PS</td>
 <td>link the item to a single content record</td></tr>
+
 <tr><td>image_id</td>		<td> </td>	<td>ReO</td>	<td> </td>	<td>PS</td>
 <td>link the item to a single image<br />(and through it to multiple content)</td></tr>
+
 </table>
 The plan to link to collection/content/image resolves the long standing problem of how to automate the inclusion of purchase buttons into the site content. Yahoo!!
 
