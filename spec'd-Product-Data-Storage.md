@@ -1,3 +1,4 @@
+![](/Users/dondrake/Pictures/Eye-Fi/10-29-14/DSC04009.JPG )
 Spec'd products may be stored in various tables, depending on the use-context.
 * OrderItem - _items ordered in the past may be edited/Re-ordered_ (**ReO**)
 * Cart - _items in the Cart may be edited_ (**C**)
