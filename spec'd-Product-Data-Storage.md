@@ -75,8 +75,8 @@ The helper should know what model source it pulled the item from, and so, can ma
                      |
                load item data
                      |
-  use type to make new concrete productUtility
+use type to make new concrete productUtility
                      |
-ajax or page render of populated edit form
-   with aid of concrete productHelper
+ ajax or page render of populated edit form
+    with aid of concrete productHelper
 </pre>
