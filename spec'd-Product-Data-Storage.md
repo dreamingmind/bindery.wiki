@@ -1,8 +1,8 @@
 Spec'd products may be stored in various tables, depending on the use-context.
-* OrderItem - _items ordered in the past may be edited/_**ReO** _Re-ordered_
-* Cart - _items in the_ **C** _Cart may be edited_
-* WishList - _items in the_ **WL** _WishList may be edited/ordered_
-* PreSpec - _items that have been_ **PS** _PreSpecd and shown in an article can be edited/ordered_
+* OrderItem - _items ordered in the past may be edited/Re-ordered_ (**ReO**)
+* Cart - _items in the Cart may be edited_ (**C**)
+* WishList - _items in the WishList may be edited/ordered_ (**WL**)
+* PreSpec - _items that have been PreSpecd and shown in an article can be edited/ordered_ (**PS**)
 
 Here are the fields and the tables that would use them
 <table>
