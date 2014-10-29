@@ -66,11 +66,12 @@ The helper should know what model source it pulled the item from, and so, can ma
 <pre>
                   Process
           ----------------------
-        catalogs->edit(source, id)
+        catalogs->edit_item(source, id)
                      |
               switch on source
                      |
              init source model
+           setup layout and view
                      |
                load item data
                      |
