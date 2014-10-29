@@ -1,0 +1,1 @@
+lower right $ that grows up-left to provide the purchase info/choices
