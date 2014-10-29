@@ -36,3 +36,5 @@ Here are the fields and the tables that would use them
 <tr><td>image_id</td>		<td> </td>	<td>ReO</td>	<td> </td>	<td>PS</td>
 <td>link the item to a single image<br />(and through it to multiple content)</td></tr>
 </table>
+The plan to link to collection/content/image resolves the long standing problem of how to automate the inclusion of purchase buttons into the site content. Yahoo!!
+
