@@ -8,12 +8,16 @@ An Order may gather either OrderLine or Cart records depending on whether the or
 <tr><td> `ship_id`</td><td>int(11) NOT NULL`</td><td> COMMENT 'address this was shipped to'</td></tr>
 <tr><td> `bill_id`</td><td>int(11) NOT NULL`</td><td> COMMENT 'address this was billed to'</td></tr>
 <tr><td> `transaction_id`</td><td>varchar(128) NOT NULL DEFAULT ''`</td><td> COMMENT 'paypal or others may have a transaction #. assoc data can go to supplements'</td></tr>
+<tr><td> `tracking_number`</td><td>varchar(128) NOT NULL DEFAULT ''`</td><td> COMMENT 'shipper's tracking number'</td></tr>
+<tr><td> `carrier`</td><td>varchar(50) NOT NULL DEFAULT 'USPS'`</td><td> COMMENT 'shippment carrier' <br />
+<tr><td> `method`</td><td>varchar(50) NOT NULL DEFAULT 'Priority'`</td><td> COMMENT 'shippment method' <br />
 <tr><td> `state`</td><td>varchar(50) NOT NULL DEFAULT ''`</td><td> COMMENT 'in case I need to track the progress of an order' <br />
 cart = the items are still in the cart. This header record can gather cart items until the purchase is made.</td></tr>
 <tr><td> `cart`</td><td>tinyint(1) NOT NULL`</td><td> COMMENT ''</td></tr>
 <tr><td> `invoice_number`</td><td>varchar(20) NOT NULL DEFAULT ''`</td><td> COMMENT 'probably my qb invoice? but possibly a paypal inv? we can link invoice-belongsTo-orders if necessary'</td></tr>
 <tr><td> `phone`</td><td>varchar(20) DEFAULT NULL`</td><td> COMMENT 'contact number for shipping/order'</td></tr>
 <tr><td> `email`</td><td>varchar(128) DEFAULT NULL`</td><td> COMMENT 'contact email for order'</td></tr>
+<tr><td> `collection_id`</td><td>int(11) DEFAULT NULL`</td><td> COMMENT 'automatically start a content collection?'</td></tr>
 </table>
 ##sql##
 ```
