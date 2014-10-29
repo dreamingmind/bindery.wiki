@@ -59,3 +59,22 @@ Admins should be able to edit in place (to keep content correct)
 
 Others can order, then edit their cart items. Once an item becomes an OrderLine, it can't be edited by the user (but can by the admin)
 
+links will be /contents/edit_item/`source`/`id`
+
+The helper should know what model source it pulled the item from, and so, can make the link.
+
+<pre>
+                  Process
+          ----------------------
+        catalogs->edit(source, id)
+                     |
+              switch on source
+                     |
+             init source model
+                     |
+               load item data
+                     |
+  get type, make new concrete productType
+                     |
+ajax or page render of populated edit form
+</pre>
