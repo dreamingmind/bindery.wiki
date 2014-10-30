@@ -5,6 +5,7 @@ An Order may gather either OrderLine or Cart records depending on whether the or
 <tr><td> `modified`</td><td>datetime DEFAULT NULL`</td><td> COMMENT </td></tr>
 <tr><td> `number`</td><td>varchar(9) NOT NULL DEFAULT ''`</td><td> COMMENT 'order number 1403-ACCD like amp'</td></tr>
 <tr><td> `user_id`</td><td>int(11) DEFAULT NULL`</td><td> COMMENT 'user who ordered'</td></tr>
+<tr><td> `session_id`</td><td>varchar(36) DEFAULT NULL`</td><td> COMMENT 'either this OR user_id will have content'</td></tr>
 <tr><td> `bill_id`</td><td>int(11) NOT NULL`</td><td> COMMENT 'address this was billed to'</td></tr>
 <tr><td> `transaction_id`</td><td>varchar(128) NOT NULL DEFAULT ''`</td><td> COMMENT 'paypal or others may have a transaction #. assoc data can go to supplements'</td></tr>
 <tr><td> `tracking_number`</td><td>varchar(128) NOT NULL DEFAULT ''`</td><td> COMMENT 'shipper's tracking number'</td></tr>
@@ -22,6 +23,7 @@ CREATE TABLE `orders` (
   `modified` datetime DEFAULT NULL,
   `number` varchar(9) NOT NULL DEFAULT '' COMMENT 'order number 1403-ACCD like amp',
   `user_id` int(11) DEFAULT NULL COMMENT 'user who ordered',
+  `session_id` varchar(36) DEFAULT NULL COMMENT 'either this OR user_id will have content',
   `bill_id` int(11) NOT NULL COMMENT 'address this was billed to',
   `transaction_id` varchar(128) NOT NULL DEFAULT '' COMMENT 'paypal or others may have a transaction #. assoc data can go to supplements',
   `invoice_number` varchar(20) NOT NULL DEFAULT '' COMMENT 'probably my qb invoice? but possibly a paypal inv? we can link invoice-belongsTo-orders if necessary',
