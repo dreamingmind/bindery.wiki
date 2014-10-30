@@ -20,8 +20,8 @@ Here are the fields and the tables that would use them
 <tr><td>type</td>			<td>C</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
 <td>to identify and make concrete helpers/utitlities</td></tr>
 
-<tr><td>data</td>			<td>*</td>	<td>ReO</td>	<td>WL</td>	<td>PS</td>
-<td>serialize data for a specification form<br />* Cart stores data in Supplement</td></tr>
+<tr><td>_data_</td>			<td>*C</td>	<td>*ReO</td>	<td>*WL</td>	<td>*PS</td>
+<td>* serialize data for a specification form<br />stored in Supplement (hasMany(Supplement)</td></tr>
 
 <tr><td>price</td>			<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
 <td>cost of a single unit</td></tr>
@@ -32,13 +32,13 @@ Here are the fields and the tables that would use them
 <tr><td>_total_</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
 <td>virtual field = price*quantity</td></tr>
 
-<tr><td>order_id</td>		<td> </td>	<td>ReO</td>	<td> </td>	<td> </td>
+<tr><td>order_id</td>		<td>C</td>	<td>ReO</td>	<td> </td>	<td> </td>
 <td>order is a collection record</td></tr>
 
 <tr><td>user_id</td>		<td>C</td>	<td>ReO</td>	<td>WL</td>	<td> </td>
 <td></td></tr>
 
-<tr><td>session_id</td>		<td>C</td>	<td> </td>		<td> </td>	<td></td>
+<tr><td>session_id</td>		<td>C</td>	<td>ReO</td>		<td> </td>	<td></td>
 <td> if the user is not logged in</td></tr>
 
 <tr><td>collection_id</td>	<td> </td>	<td>ReO</td>	<td> </td>	<td>PS</td>
