@@ -1,3 +1,24 @@
+**Proposed schema for US, belongsTo(various) addresses table**
+
+```
+CREATE TABLE `addresses` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `created` datetime DEFAULT NULL,
+  `modified` datetime DEFAULT NULL,
+  `name1` varchar(100) NOT NULL,
+  `name2` varchar(100) NOT NULL,
+  `address1` varchar(100) NOT NULL,
+  `address2` varchar(100) NOT NULL,
+  `city` varchar(100) NOT NULL DEFAULT '',
+  `state` varchar(2) NOT NULL,
+  `postal_code` varchar(20) NOT NULL,
+  `country` varchar(10) NOT NULL DEFAULT '',
+  `foreign_key` int(11) DEFAULT NULL,
+  `foreign_table` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+```
+
 **Postal recommendations**
 
 Use the following guidelines:
