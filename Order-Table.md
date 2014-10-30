@@ -12,6 +12,7 @@ An Order may gather either OrderLine or Cart records depending on whether the or
 <tr><td> `phone`</td><td>varchar(20) DEFAULT NULL`</td><td> COMMENT 'contact number for shipping/order'</td></tr>
 <tr><td> `email`</td><td>varchar(128) DEFAULT NULL`</td><td> COMMENT 'contact email for order'</td></tr>
 <tr><td> `collection_id`</td><td>int(11) DEFAULT NULL`</td><td> COMMENT 'automatically start a content collection?'</td></tr>
+<tr><td> `state`</td><td>varchar(20) DEFAULT NULL`</td><td> COMMENT 'cart, shipping, history, chekout'</td></tr>
 </table>
 ##sql##
 ```
@@ -27,6 +28,20 @@ CREATE TABLE `orders` (
   `phone` varchar(20) DEFAULT NULL COMMENT 'contact number for shipping/order',
   `email` varchar(128) DEFAULT NULL COMMENT 'contact email for order',
   `collection_id` int(11) DEFAULT NULL COMMENT 'Automatically start a content collection?',
+  `state` varchar(20) DEFAULT NULL COMMENT 'cart, shipping, history, checkout',
   PRIMARY KEY (`id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
 ```
+**State Management**
+
+(some of these ideas might overlap or conflict with Cart/Purchase/Biscuit code. resolution needed)
+
+There could be a base Order.
+
+Concrete Order Model versions could be Order_State_
+
+Or maybe their not models, they might be utility classes rather than full models and Order could load the variant needed for its current state.
+
+Helpers might be needed for the states too.
+* view(), view(cart) _ajax_, view(checkout) _page in a process_
+* history(), history(customer), history(range), history(cust, range), history(state)
