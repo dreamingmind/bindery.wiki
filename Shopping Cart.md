@@ -73,3 +73,5 @@ Planned: The supplement data will be retrieved, modified and the edited cart rec
 
 ## Helpers
 ## Views
+## How PurchasesComponent keeps carts attached to users
+![PurchasesComponent startup()](https://cloud.githubusercontent.com/assets/1307216/4907984/1ee2c93e-6466-11e4-8557-58966856f549.png)
