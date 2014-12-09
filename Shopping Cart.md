@@ -75,3 +75,8 @@ Planned: The supplement data will be retrieved, modified and the edited cart rec
 ## Views
 ## How PurchasesComponent keeps carts attached to users
 ![PurchasesComponent startup()](https://cloud.githubusercontent.com/assets/1307216/4908094/f081a924-6466-11e4-8df5-2ebff55bff79.png)
+## Hard coded assumptions
+* CartItem model is assumed
+    * field structure is assumed at many points
+* Supplement model belongsTo CartItem is assumed
+    * specific method calls and field structure is assumed
