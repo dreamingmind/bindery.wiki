@@ -21,3 +21,4 @@ Once the cart entry is generated, the component will return a rendered cart pall
 
 The back-end requirement is to have a case in the factory that can uniquely detect the kind of product your customer is purchasing, and to have a concrete Product utility that can generalize the form that describes the product into a standard Cart record.
 
+![dsc04058](https://cloud.githubusercontent.com/assets/1307216/5360767/9f1f1c3a-7f7b-11e4-863f-f78a8bfcc188.JPG)
