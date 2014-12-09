@@ -11,7 +11,7 @@ When the concrete Product writes the Cart record it also:
 The `type` field allows re-instantiation of the concrete Product utility for later processing and also cues the instantiation of a Helper suited to the type of product.
 
 ##Making new purchasable items in the site##
-The minimum requirement for making a new purchasable item is a form that includes a button with its click linked to cart.js->addToCart
+The minimum front-end requirement for making a new purchasable item is a form that includes a button with its click linked to cart.js->addToCart
 
 addToCart will post the form to the PurchasesComponent.
 
@@ -19,4 +19,4 @@ The component will ask the PurchasedProductFactory to analyze the form data and 
 
 Once the cart entry is generated, the component will return a rendered cart pallet to the javascript for display on the page.
 
-So the main structural requirement is to have a case in the factory that can uniquely detect the kind of product your customer is purchasing, and to have a concrete Product utility that can generalize the form that describes the product into a standard Cart record.
+The back-end requirement is to have a case in the factory that can uniquely detect the kind of product your customer is purchasing, and to have a concrete Product utility that can generalize the form that describes the product into a standard Cart record.
