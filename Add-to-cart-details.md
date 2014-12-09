@@ -20,3 +20,4 @@ The component will ask the PurchasedProductFactory to analyze the form data and 
 Once the cart entry is generated, the component will return a rendered cart pallet to the javascript for display on the page.
 
 The back-end requirement is to have a case in the factory that can uniquely detect the kind of product your customer is purchasing, and to have a concrete Product utility that can generalize the form that describes the product into a standard Cart record.
+
