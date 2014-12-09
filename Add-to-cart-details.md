@@ -11,7 +11,7 @@ When the concrete Product writes the Cart record it also:
 The `type` field allows re-instantiation of the concrete Product utility for later processing and also cues the instantiation of a Helper suited to the type of product.
 
 ##Making new purchasable items in the site##
-The minimum requirement form making a new purchasable item is a form that includes a button with its click linked to cart.js->addToCart
+The minimum requirement for making a new purchasable item is a form that includes a button with its click linked to cart.js->addToCart
 
 addToCart will post the form to the PurchasesComponent.
 
