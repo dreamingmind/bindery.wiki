@@ -32,5 +32,13 @@ In both cases $this->Cart is the helper called to render the Submit button. But 
 - **View Class**<br />
 CartEditView takes additional steps when rendering product purchase forms to insure they are populated with existing data when the user has requested to edit an existing cart item. 
 The save view will probably help when pre-spec'd product data is available to populate the form.
+An AppController method has been created to swap in different View classes. It can be called from any controller action:
+```php
+    public function editCatalogItem($id, $pname) {
+        ...
+        $this->viewClassOverride('CartEditView');
+        ....
+```
+
 		
 
