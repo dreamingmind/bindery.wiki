@@ -1,6 +1,6 @@
 ##Overview
 ##Helpers
-There are currently two families of Helpers that operate on orders and their parts. One of them focuses on rendering Items and dealing with the different types of items. The other focuses on rendering differences at different Order States. They rely on different types of abstraction.
+There are currently two families of Helpers that operate on orders and their parts. One of them focuses on rendering Items and dealing with the different types of items. The other focuses on rendering different Order States. They rely on different types of abstraction.
 
 There is also an alternate View class that overrides View->element() during the Cart state.
 - **PurchasedProductHelper**<br />
