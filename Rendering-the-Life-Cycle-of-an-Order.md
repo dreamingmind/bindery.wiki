@@ -20,7 +20,7 @@ The parent class still carries the full interface for helper calls. When necessa
 - **CartHelper**<br />
 This should probably be refactored as OrderHelper<br />
 Orders may appear on the same UI when they are in different states. For example, the same form is used for a pre-spec'd Custom product that can be added to the Shopping Cart and for an existing cart item that has been brought up for further editing.<br />
-In both cases $this->Cart is the helper called to render the Submit button. But a different helper will be installed under this alias in each case. The controller action that prepares the page will also prepare the correct help to handle rendering at this Order State.
+In both cases $this->Cart is the helper called to render the Submit button. But a different helper will be installed under this alias in each case. The controller action that prepares the page will also prepare the correct helper to handle rendering at this Order State.
 ```php
     //Controllers/CatalogsController.php
     public function editCatalogItem($id, $pname) {
