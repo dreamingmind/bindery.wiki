@@ -16,7 +16,7 @@ The parent class still carries the full interface for helper calls. When necessa
 ```
 - TODO : PurchasedProductHelper
     - Make an abstract base class to insure the type-specific helpers conform to the same interface
-    - Create a method that can discover the type of cart item. This will get specific implementation code like line 3 above out isolated in one place.
+    - Create a method that can discover the type of cart item. This will get specific implementation code like line 3 above out isolated in one place. Or make the argument a string that is the Type?
 - **CartHelper**<br />
 This should probably be refactored as OrderHelper<br />
 Orders may appear on the same UI when they are in different states. For example, the same form is used for a pre-spec'd Custom product that can be added to the Shopping Cart and for an existing cart item that has been brought up for further editing.<br />
