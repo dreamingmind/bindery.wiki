@@ -1,7 +1,7 @@
 See: [Purchases Component](PurchasesComponent)
 
 Cart is a Model alias for the orders table
-```
+```sql
 CREATE TABLE `orders` (
   `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
   `number` varchar(9) DEFAULT '' COMMENT 'order number 1403-ACCD like amp',
