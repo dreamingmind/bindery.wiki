@@ -3,6 +3,18 @@ PurchasesComponent is gets wired into the system so a user's cart will follow th
 
 PurchasesComponent also manages the CRUD processes for CartItems. It can handle items of widely varying complexity as will be described.
 
+###Add to cart and Edit a purchased product###
+When items are added to the cart, the Component passes the current Session and the Posted data from the request to the PurchasedProductFactory. The Factory examines the posted data and instantiates the correct concrete Product Utility for management of the request.
+
+[Add to cart](Add-to-cart-details)
+
+The Product Utility will parse the data into a Cart record and link the source data to that record as a Supplement record.
+
+Planned: Add to cart will be able to detect an edit and re-save a cart record (probably by detection of a cart id in the posted data)
+
+###Update Quantity###
+Planned: The supplement data will be retrieved, modified and the edited cart record re-saved
+
 ##Model overview##
 **Cart Model** - [partial specification](Cart-Model)
 
