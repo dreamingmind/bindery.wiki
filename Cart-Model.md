@@ -1,4 +1,4 @@
-[Purchases Component](PurchaseComponent)
+[Purchases Component](PurchasesComponent)
 ```
 CREATE TABLE `carts` (
   `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
