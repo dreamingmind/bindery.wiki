@@ -1,4 +1,5 @@
-[Purchases Component](PurchasesComponent)```
+[Purchases Component](PurchasesComponent)
+```
 CREATE TABLE `supplements` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `type` varchar(100) DEFAULT '' COMMENT 'what kind of data is contained',
