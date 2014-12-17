@@ -6,6 +6,8 @@ PurchasesComponent also manages the CRUD processes for CartItems. It can handle 
 ##Model overview##
 Cart Model - [partial specification](Cart-Model)
 
+Cart is an alias for the ```orders``` table. The plan is to make Cart a **state** of an order record.
+
 CartItem Model - [partial specification](CartItem-Model)
 
 Supplement Model - [partial specification](Supplement-Model)
