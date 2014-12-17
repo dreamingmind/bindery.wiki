@@ -1,4 +1,5 @@
 See: [Purchases Component](PurchasesComponent)
+
 Cart is a Model alias for the orders table
 ```
 CREATE TABLE `orders` (
