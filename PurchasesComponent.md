@@ -3,6 +3,7 @@ PurchasesComponent is gets wired into the system so a user's cart will follow th
 
 PurchasesComponent also manages the CRUD processes for CartItems. It can handle items of widely varying complexity as will be described.
 
+##Cart Item Handling##
 ###Add to cart and Edit a purchased product###
 When items are added to the cart, the Component passes the current Session and the Posted data from the request to the PurchasedProductFactory. The Factory examines the posted data and instantiates the correct concrete Product Utility for management of the request.
 
