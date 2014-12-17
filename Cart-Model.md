@@ -10,7 +10,7 @@ CREATE TABLE `orders` (
   `ship_id` int(11) DEFAULT NULL COMMENT 'address this was shipped to',
   `bill_id` int(11) DEFAULT NULL COMMENT 'address this was billed to',
   `transaction_id` varchar(128) DEFAULT '' COMMENT 'paypal or others may have a transaction #. assoc data can go to supplements',
-// tracking number should go to a ship table
+  # tracking_number should go to a ship table
   `tracking_number` varchar(128) DEFAULT NULL COMMENT 'shipper''s tracking number',
   `carrier` varchar(50) DEFAULT 'USPS' COMMENT 'shippment carrier',
   `method` varchar(50) DEFAULT 'Prioity' COMMENT 'shippment method',
