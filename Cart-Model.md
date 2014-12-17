@@ -1,4 +1,5 @@
-[Purchases Component](PurchasesComponent)
+See: [Purchases Component](PurchasesComponent)
+Cart is a Model alias for the orders table
 ```
 CREATE TABLE `orders` (
   `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
