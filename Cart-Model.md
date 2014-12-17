@@ -1,6 +1,6 @@
 [Purchases Component](PurchasesComponent)
 ```
-CREATE TABLE `carts` (
+CREATE TABLE `orders` (
   `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
   `number` varchar(9) DEFAULT '' COMMENT 'order number 1403-ACCD like amp',
   `user_id` int(11) DEFAULT NULL COMMENT 'user who ordered',
