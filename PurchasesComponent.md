@@ -6,6 +6,8 @@ PurchasesComponent also manages the CRUD processes for CartItems. It can handle 
 ##Model overview##
 Cart Model - [partial specification](Cart-Model)
 
-CartItems Model - [partial specification](CartItem-Model)
+CartItem Model - [partial specification](CartItem-Model)
+
+Supplement Model - [partial specification](Supplement-Model)
 
 Product types would be distinguished by the the form data that describes the product. 
