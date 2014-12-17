@@ -13,7 +13,7 @@ Cart is an alias for the ```orders``` table. The plan is to make Cart a **state*
 CartItem is an alias for ```order_items```. It contains synthesized text that fully describes the ordered item. It also contains price per unit and quantity ordered. It provides the standardized record for all types of products. 
 The text data stored here is synthesized from the form data stored in the attached Supplement record.
 
-```CartItem.type``` names the type of product that's stored in the Supplement record. The ```type``` field guides instantiation of the proper concrete utility or helper to process handle this product.
+```CartItem.type``` names the type of product that's stored in the Supplement record. The ```type``` field guides instantiation of the proper concrete utility or helper to process this product. The concrete product utility is responsible for generating the text stored in CartItem from the data provided in ```Supplement.data```
 
 **Supplement Model** - [partial specification](Supplement-Model)
 
