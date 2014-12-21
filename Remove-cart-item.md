@@ -3,10 +3,10 @@
 ##Changing the baked delete() method to work for ajax calls also##
 I like to change the baked delete to work for ajax calls, and that's what this system is expecting. It just takes a slight change to the code.
 ```php
-    // Normal delete coded up to this point
+    // Normal delete code up to this point
     if ($this->CartItem->delete()) {
         $this->Session->setFlash(__('The item was removed from your cart.'), 'f_success');
-        // comment this normal baked redirect
+        // comment this normally baked redirect
         // $this->redirect(array('action' => 'index'));
     } else {
         $this->Session->setFlash(__('The item was not removed from cart. Please try again.'), 'f_error');
