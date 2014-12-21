@@ -21,7 +21,7 @@ I like to change the baked delete to work for ajax calls, and that's what this s
 ```
 If you don't want this, just change the optional second parameter when you call Purchases->remove() to name a method other than controller->delete().
 ```php
-   //PurchaseComponent->remove allows you to set your desired delete callback
+   //PurchaseComponent->remove() allows you to set your desired delete callback
    public function remove($id, $delete = 'delete') {
       $this->controller->$delete($id);
 ```
