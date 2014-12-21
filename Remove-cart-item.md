@@ -19,4 +19,4 @@ I like to change the baked delete to work for ajax calls, and that's what this s
         $this->redirect(array('action' => 'index'));
     }
 ```
-If you don't want this, just change the call in Purchases->remove() to something other than controller->delete().
+If you don't want this, just change the optional second parameter when you call Purchases->remove() to name a method other than controller->delete().
