@@ -16,6 +16,9 @@ Planned: Add to cart will be able to detect an edit and re-save a cart record (p
 ###Update Quantity###
 Planned: The supplement data will be retrieved, modified and the edited cart record re-saved
 
+###Remove Cart Item###
+[Remove cart item](Remove-cart-item)
+
 ##Model overview##
 **Cart Model** - [partial specification](Cart-Model)
 
